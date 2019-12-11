@@ -1,0 +1,1 @@
+The Dried Reef is a new biome added by Beasts.
