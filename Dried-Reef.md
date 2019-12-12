@@ -10,4 +10,5 @@ The Dried Reef is a new biome added by Beasts. It is essentially a coral reef on
 - Vile Eel
 - Scallop
 - Skewer Shrimp
+
 The Dried Reef can be found in default Minecraft worlds, along with other biomes. It can also be found using the "Beasts Biomes" world type, which will only generate the Dried Reef. 
