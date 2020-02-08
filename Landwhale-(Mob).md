@@ -2,7 +2,8 @@ Landwhales are one of the - if not _the_ - largest mob in Beasts, they uncommonl
 
 ![The Landwhale, in all of its majesty](https://cdn.discordapp.com/attachments/661423201741438977/661428111287779398/landwhale.png)
 
-As their name may imply, the Landwhale almost identically resembles a typical cetacean balanced on four trunky legs. Coral growths of all colors can be seen on their back, possibly allowed to prosper thanks to their relatively slow lifestyle;
+As their name may imply, the Landwhale almost identically resembles a typical cetacean balanced on four trunky legs. Coral growths of all colors can be seen on their back, possibly allowed to prosper thanks to their relatively slow lifestyle.
+
 Gentle giants by nature, the landwhale spend their time slowly wandering the Reef without fear of predators for the virtue of their sheer size. They occasionally also localize very distinct cries, which will be one of the first cues of their presence.
 
 In the wild, they possess 40 HP - or 20 full hearts of health (this rises to be up to 60 HP/30 hearts upon being tamed). But have no means to actually inflict any damage, opting to panic and run away should a threat arise. 
