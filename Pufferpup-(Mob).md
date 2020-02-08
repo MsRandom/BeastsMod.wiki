@@ -1,1 +1,2 @@
-To be written.
+Pufferpups are the mob that started the whole mod. They have lots of features, from dancing to inflating. Pufferpups spawn in the Dried Reef and can be tamed with Leafy Bones. They can be bred with Spider Eye. They have 16 health (8 hearts.) If they are damaged they will inflate and float up into the air, similar to a balloon. When they are inflated, they will damage other creatures near them. Pufferpups will also dance to music like parrots. On death, pufferpups drop 1-3 Puffer Scales, a 
+crafting material.
