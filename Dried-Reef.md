@@ -14,4 +14,4 @@ The Dried Reef is a new biome added by Beasts. It is essentially a coral reef on
 - Butterflyfish
 - Trimola
 
-The Dried Reef can be found in default Minecraft worlds, along with other biomes. It can also be found using the "Beasts Biomes" world type, which will only generate the Dried Reef. 
+The Dried Reef can be found in default Minecraft worlds, along with other biomes, or RTG worlds created with the Realistic Terrain Generation mod. It can also be found using the "Beasts Biomes" world type, which will only generate the Dried Reef. 
