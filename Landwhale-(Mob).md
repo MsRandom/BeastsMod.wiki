@@ -2,14 +2,14 @@ Landwhales are one of the - if not _the_ - largest mob in Beasts, they uncommonl
 
 ![The Landwhale, in all of its majesty](https://cdn.discordapp.com/attachments/661423201741438977/661428111287779398/landwhale.png)
 
-As their name may imply, the Landwhale almost identically resembles a typical cetacean balanced on four trunky legs. Coral growths of all colors can be seen on their back, possibly allowed to grow thanks to their relatively slow lifestyle.
-Gentle giants by nature, the landwhale spend their time slowly wandering the Reef without fear of predators for the virtue of their sheer size. They occasionally also localized very distinct cries, which will be one of the first cues of their presence.
+As their name may imply, the Landwhale almost identically resembles a typical cetacean balanced on four trunky legs. Coral growths of all colors can be seen on their back, possibly allowed to prosper thanks to their relatively slow lifestyle.
+Gentle giants by nature, the landwhale spend their time slowly wandering the Reef without fear of predators for the virtue of their sheer size. They occasionally also localize very distinct cries, which will be one of the first cues of their presence.
 
 In the wild, they possess 40 HP - or 20 full hearts of health (this rises to be up to 60 HP/30 hearts upon being tamed). But have no means to actually inflict any damage, opting to panic and run away should a threat arise. 
 
-The player can interact with the Landwhale with shears, which will yield them a random amount of land corals. This can be repeated every 24000 ticks or two Minecraft days. Killing them will also drop the same items, but otherwise will not offer any extra benefits. 
+The player can interact with the Landwhale with shears, which will yield them a random amount of land corals. This can be repeated every 24000 ticks or two Minecraft days. Killing them will also drop the same items, but otherwise does not offer any extra benefits. 
 
-The Landwhale's most outstanding use is that they can be tamed and ridden much like a horse. Like vanilla Wolves, they are tamed from being fed a certain food item, [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Coconut) until confirmed by heart particles. At which point they can be equipped with a saddle should they already be sheared and ridden. Note that the saddles will prevent the corals from regrowing naturally.
+The Landwhale's most outstanding use is that they can be tamed and ridden much like a horse. Like vanilla Wolves, they are tamed from being fed a certain food item, [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Coconut) until confirmed by heart particles. At which point they can be equipped with a saddle - should they already be and - and ridden. Note that the saddles will prevent the corals from regrowing naturally.
 
 As a mount, the Landwhale is nowhere near as agile as a horse, but their sheer size and health poor guarantees that they are the sturdiest and probably most secure platform for combat. Alternatively, their capacity to carry up to two players an extra slot for a chest also offers a fairly efficient means of mass transport. 
 
