@@ -1,4 +1,4 @@
-The Dried Reef is a new biome added by Beasts. It is essentially a coral reef on land. Many objects generate in the Dried Reef, such as Palm Trees, Jellywood trees, Coral Plants, Coral Masses, Giant Sea Shells, Giant Anemones, and Rocks. The Dried Reef also has 11 unique creatures that spawn there, said creatures are:
+The Dried Reef is a new biome added by Beasts. It is essentially a coral reef on land. Many objects generate in the Dried Reef, such as Palm Trees, Jellywood trees, Coral Plants, Coral Masses, Giant Sea Shells, Giant Anemones, and Rocks. The Dried Reef also has 14 unique creatures that spawn there, said creatures are:
 - Landwhale
 - Coconut Crab
 - Legfish
@@ -10,5 +10,8 @@ The Dried Reef is a new biome added by Beasts. It is essentially a coral reef on
 - Vile Eel
 - Scallop
 - Skewer Shrimp
+- Slime Slug
+- Butterflyfish
+- Trimola
 
 The Dried Reef can be found in default Minecraft worlds, along with other biomes. It can also be found using the "Beasts Biomes" world type, which will only generate the Dried Reef. 
