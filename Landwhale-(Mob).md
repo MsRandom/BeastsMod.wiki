@@ -1,4 +1,4 @@
-Landwhales are one of the - if not _the_ - largest mob in Beast, they uncommonly spawn as individuals in the Dry Reef biomes.
+Landwhales are one of the - if not _the_ - largest mob in Beasts, they uncommonly spawn as individuals in the Dry Reef biomes.
 
 ![The Landwhale, in all of its majesty](https://cdn.discordapp.com/attachments/661423201741438977/661428111287779398/landwhale.png)
 
@@ -12,3 +12,5 @@ The player can interact with the Landwhale with shears, which will yield them a 
 The Landwhale's most outstanding use is that they can be tamed and ridden much like a horse. Like vanilla Wolves, they are tamed from being fed a certain food item, [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Coconut) until confirmed by heart particles. At which point they can be equipped with a saddle should they already be sheared and ridden. Note that the saddles will prevent the corals from regrowing naturally.
 
 As a mount, the Landwhale is nowhere near as agile as a horse, but their sheer size and health poor guarantees that they are the sturdiest and probably most secure platform for combat. Alternatively, their capacity to carry up to two players an extra slot for a chest also offers a fairly efficient means of mass transport. 
+
+As an extra cosmetic feature, the Landwhale will initiate a game of fetch with the player if thrown a coconut.
