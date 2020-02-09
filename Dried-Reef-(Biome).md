@@ -1,5 +1,5 @@
 The Dried Reef is a new biome added by Beasts. It is essentially a coral reef on land. Many objects generate in the Dried Reef, such as Palm Trees, Jellywood trees, Coral Plants, Coral Masses, Giant Sea Shells, Giant Anemones, and Rocks. The Dried Reef also has 14 unique creatures that spawn there, said creatures are:
-- [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale(mob))
+- [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob))
 - Coconut Crab
 - Legfish
 - Pufferpup
