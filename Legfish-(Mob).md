@@ -18,6 +18,6 @@ Known inspirations for the Legfish variants include:
 * The black ray goby
 * The fire goby
 * The threadfin cardinalfish
-* Thethey spot cardinalfish
+* The barspot cardinalfish
 * The mandarinfish
 * ?
