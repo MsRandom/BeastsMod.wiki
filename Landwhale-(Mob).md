@@ -14,7 +14,7 @@ The player can interact with the Landwhale with shears, which will yield them a 
 
 The Landwhale's most outstanding use is that they can be tamed and ridden much like a horse. Taming them requires feeding the landwhale a certain food item, [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Coconut), until confirmed by heart particles. At which point they can be equipped with a saddle - should they already be sheared previously - and ridden. Note that the saddles will prevent the corals from regrowing naturally.
 
-As a mount, the Landwhale is nowhere near as agile as a horse, but their sheer size and health pool essentially make them a moving fortress capable of keeping out most harm, from [Vile Eels](e) to skeletons.
+As a mount, the Landwhale is nowhere near as agile as a horse, but their sheer size and health pool essentially make them a moving fortress capable of keeping out most harm, from [Vile Eels](https://github.com/MsRandom/BeastsMod/wiki/Vile-Eel-(Mob)) to skeletons.
 Alternatively, their capacity to carry up to two players and a chest also offers a fairly efficient means of mass transport. 
 
 As an extra cosmetic feature, the Landwhale will initiate a game of fetch with the player if thrown a coconut.
