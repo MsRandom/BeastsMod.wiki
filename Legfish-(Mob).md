@@ -7,7 +7,11 @@ Literal fish with legs, they are the terrestrial equivalent of the Update Aquati
 They possess very little health, no special drop, and they can neither be tamed or domesticated. Instead, they serve as ambient mobs endemic to the biome. Some hostile mobs like the Vile Eel do attack them, but without any means to defend themselves, they can only run or die.
 
 Known species the Legfish is based on includes:
-* The yellow longnose butterflyfish.
-* The copperband butterflyfish.
-* The Banggai cardinalfish.
-* 
+* The yellow longnose butterflyfish
+* The copperband butterflyfish
+* The Banggai cardinalfish
+* The mandarinfish
+* The pajama cardinalfish
+* The whitetail dascyllus
+* The red saddleback anemonefish
+*
