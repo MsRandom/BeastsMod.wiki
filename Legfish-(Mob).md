@@ -10,9 +10,11 @@ Possible inspirations for the Legfish variants include:
 * The yellow longnose butterflyfish
 * The copperband butterflyfish
 * The Banggai cardinalfish
-* The mandarinfish
+* The yellow prawn-goby
+* The green clown goby
 * The pajama cardinalfish
-* The whitetail dascyllus
+* The black ray goby
 * The fire goby
-* The red saddleback anemonefish
-* The broad-barred goby
+* The threadfin cardinalfish
+* The barspot cardinalfish
+* The mandarinfish
