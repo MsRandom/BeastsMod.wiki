@@ -14,4 +14,4 @@ Known species the Legfish is based on includes:
 * The pajama cardinalfish
 * The whitetail dascyllus
 * The red saddleback anemonefish
-*
+* The broad-barred goby
