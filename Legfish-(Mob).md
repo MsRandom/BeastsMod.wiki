@@ -6,6 +6,8 @@ Literal fish with legs, they are the terrestrial equivalent of the Update Aquati
 
 They possess very little health, no special drop, and they can neither be tamed or domesticated. By and large, the Legfish only serve as ambient mobs endemic to the biome. Some hostile mobs like the Vile Eel do attack them, but without any means to defend themselves, they can only really run for their lives.
 
+Interestingly, despite not majorly deviating from their fishy counterpart in appearance, the legfish will sink like a rock and drown in deep water. A contrast to how regular fish suffocates on land.
+
 Possible inspirations for the Legfish variants include:
 * The yellow longnose butterflyfish
 * The copperband butterflyfish
@@ -16,5 +18,5 @@ Possible inspirations for the Legfish variants include:
 * The black ray goby
 * The fire goby
 * The threadfin cardinalfish
-* The barspot cardinalfish
+* Thethey spot cardinalfish
 * The mandarinfish
