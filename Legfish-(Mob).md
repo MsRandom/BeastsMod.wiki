@@ -20,4 +20,3 @@ Known inspirations for the Legfish variants include:
 * The threadfin cardinalfish
 * The barspot cardinalfish
 * The mandarinfish
-* ?
