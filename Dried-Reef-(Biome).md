@@ -3,7 +3,7 @@ The Dried Reef, sometimes referred to as the Dry Reef, is a new biome added by B
 - [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob))
 - [Legfish](https://github.com/MsRandom/BeastsMod/wiki/Legfish-(Mob))
 - [Pufferpup](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob))
-- Coral Branchie
+- [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob))
 - [Giant Garden Eel](https://github.com/MsRandom/BeastsMod/wiki/Giant-Garden-Eel-(Mob))
 - Anemone Crawler
 - Hermit Turtle
