@@ -1,6 +1,6 @@
 Coconut crabs are small crustaceans added by Beasts. They can, in theory, spawn anywhere naturally as long as it is near a coconut tree.
 
-![The Cröb](https://i.imgur.com/5RppPsc_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
+![The Cröb](https://cdn.discordapp.com/attachments/661423201741438977/661428068984029195/coconut.PNG)
 
 A wordplay manifested, the Coconut crabs are simply moderately sized orange crabs who carries a whole coconut on their back. Likely not as a shell since the coconut is noted to be still edible.
 
@@ -12,4 +12,4 @@ Despite their small size, the coconut crabs have 10 HP/5 Hearts of health, and c
 
 The coconut they carry can only be harvested as a mob drop, this kills the crab. An additional of 1-3 Crab legs can be dropped also, which are moderately good food items.
 
-For its special ability, the crab uses a sword. Similar to a zombie, the Coconut crab can pick up dropped items identified as swords on the ground and wield them with corresponding damage; only dropping them upon death. Whether they can spawn naturally armed or can use modded swords remains inconclusive. 
+For its special ability, the crab uses a sword. Similar to a Zombie, the Coconut crab can pick up dropped items identified as swords on the ground and wield them with corresponding damage; only dropping them upon death. Whether they can spawn naturally armed or can use modded swords remains inconclusive. 
