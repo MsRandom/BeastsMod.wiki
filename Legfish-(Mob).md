@@ -1,4 +1,4 @@
-Legfish refers to a collection of tropical-fish-like mobs added in Beasts, they spawn throughout the Dried Reef in colorful clusters.
+Legfish refers to a collection of tropical-fish-like mobs added in Beasts, they spawn throughout the [Dried Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)) in colorful clusters.
 
 ![Legfish legfish legfish legfish](https://i.imgur.com/SN8aXET_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
 
