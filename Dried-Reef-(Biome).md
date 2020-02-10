@@ -1,17 +1,29 @@
-The Dried Reef, sometimes referred to as the Dry Reef, is a new biome added by Beasts. It is essentially a coral reef on land. Many new structures and blocks generate in the Dried Reef, such as Palm Trees, Jellywood trees, Coral Plants, Coral Masses, Giant Sea Shells, Giant Anemones, and rock formations. The Dried Reef also has 14 unique creatures that spawn there, said creatures are:
+The Dried Reef, sometimes referred to as the Dry Reef, is a new - and the first - biome added by Beasts. True to its name, the biome is essentially a coral reef on land, supporting an entire ecosystem of land-dwelling former sea creatures.
+
+Being one of the richest biomes the mod has to offer, the Dry Reef offers plenty in both biodiversity and other oddities.
+
+**Current known mobs**
 - [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob))
 - [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob))
 - [Legfish](https://github.com/MsRandom/BeastsMod/wiki/Legfish-(Mob))
 - [Pufferpup](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob))
 - [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob))
 - [Giant Garden Eel](https://github.com/MsRandom/BeastsMod/wiki/Giant-Garden-Eel-(Mob))
-- Anemone Crawler
-- Hermit Turtle
-- Vile Eel
-- Scallop
-- Skewer Shrimp
-- Slime Slug
-- Butterflyfish
-- Trimola
+- [Anemone Crawler](https://github.com/MsRandom/BeastsMod/wiki/Anemone-Crawler-(Mob))
+- [Hermit Turtle](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Turtle-(Mob))
+- [Vile Eel](https://github.com/MsRandom/BeastsMod/wiki/Vile-Eel-(Mob))
+- [Scallop](https://github.com/MsRandom/BeastsMod/wiki/Scallop-(Mob))
+- [Skewer Shrimp](https://github.com/MsRandom/BeastsMod/wiki/Skewer-Shrimp-(Mob))
+- [Slime Slug](https://github.com/MsRandom/BeastsMod/wiki/Slime-Slug-(Mob))
+- [Butterflyfish](https://github.com/MsRandom/BeastsMod/wiki/Butterflyfish-(Mob))
+- [Trimola](https://github.com/MsRandom/BeastsMod/wiki/Trimola-(Mob))
 
-The Dried Reef can be found in default Minecraft worlds, along with other biomes, or RTG worlds created with the Realistic Terrain Generation mod. It can also be found using the "Beasts Biomes" world type, which will only generate the Dried Reef. 
+**Unique generation**
+- [Palm Trees (Coconut)](https://github.com/MsRandom/BeastsMod/wiki/Coconut)
+- [Jellywood "Trees"](https://github.com/MsRandom/BeastsMod/wiki/Jelly-Wood)
+- [Land Coral](https://github.com/MsRandom/BeastsMod/wiki/Coral)
+- [Giant Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell)
+- Giant Anemones
+- Hollow Rock Forms
+
+The Dried Reef can be found in default Minecraft worlds like any other biomes, even RTG worlds created with the Realistic Terrain Generation mod. The "Beasts Biomes" world type, will guarantee the generation of the Dried Reef alongside the mod's other biomes. 
