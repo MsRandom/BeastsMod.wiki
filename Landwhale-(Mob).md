@@ -1,6 +1,6 @@
-Landwhales are one of the - if not _the_ - largest mob in Beasts, they uncommonly spawn as individuals in the Dry Reef biomes.
+Landwhales are one of the - if not _the_ - largest mob in Beasts, they uncommonly spawn as individuals in the [Dry Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)) biomes.
 
-![The Landwhale, in all of its majesty](https://cdn.discordapp.com/attachments/661423201741438977/661428111287779398/landwhale.png)
+![The Landwhale, in all of its majesty](https://i.imgur.com/YMcg73V_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
 
 As their name may imply, the Landwhale almost identically resembles a typical cetacean balanced on four trunky legs. Coral growths of all colors can be seen on their back, possibly allowed to prosper thanks to their relatively slow lifestyle.
 
