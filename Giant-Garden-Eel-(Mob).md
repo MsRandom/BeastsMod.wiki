@@ -8,4 +8,4 @@ The eels can take to 20 HP/10 Hearts of damage and does not suffer from knockbac
 
 Like most mobs in the Dried Reef, they can drown despite looking almost identical to their aquatic counterpart.
 
-As a whole, the Giant Garden Eel exists as a sort of environmental hazard in the Reef. They currently have no special drop and can easily be avoided, so steering clear of their land is reckoned. Though being known for attacking almost anything, eel territories can become good shortcuts to take if one wishes to take some hostle mobs off their tail.
+As a whole, the Giant Garden Eel exists as a sort of environmental hazard in the Reef. They currently have no special drop and can easily be avoided, so steering clear of their land is reckoned. Though being known for attacking almost anything, eel territories can become good shortcuts to take if one wishes to take some hostile mobs off their tail.
