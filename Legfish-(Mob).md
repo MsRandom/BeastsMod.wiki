@@ -17,6 +17,6 @@ Known inspirations for the Legfish variants include:
 * The mandarinfish
 * ?
 
-They possess very little health, no special drop, and can neither be tamed or domesticated. By and large, the Legfish only serve as ambient mobs endemic to the biome. Some hostile mobs like the Vile Eel do attack them, but without any means to defend themselves, they can only really run for their lives.
+They only possess a meager 6 HP/3 Hearts in health, no special drop, and can neither be tamed or domesticated. By and large, the Legfish only serve as ambient mobs endemic to the biome. Some hostile mobs like the Vile Eel do attack them, but without any means to defend themselves, they can only really run for their lives.
 
 Interestingly, despite not majorly deviating from their fishy counterpart in appearance, the legfish will sink like a rock and drown in deep water. A parallel to how regular fishes flops around and suffocates on land.
