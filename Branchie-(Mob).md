@@ -8,7 +8,7 @@ As of current, there are three main categories to the Branchie.
 
 * **Wood Branchie**![We are going t](https://cdn.discordapp.com/attachments/604231061622226978/676275100412280832/all.png)
 
-Wood Branchies can be spawned from either chopping down or being near any of the vanilla trees, generated or grown. Though logs or leaves blocks directly placed by the player do not spawn Branchies
+Wood Branchies can be spawned from either chopping down or being near any of the vanilla trees, generated or grown. Even logs or leaves blocks directly placed by the player spawn Branchies.
 
 They have six variants corresponding to the six vanilla tree types. Depending on their type, a Wood Branchie drops 1-2 of any sapling and 2-4 sticks when slain.
 
