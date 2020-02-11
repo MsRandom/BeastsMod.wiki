@@ -1,6 +1,6 @@
 The Giant Garden Eels are... Giant, garden eel mobs added by Beast. They spawn in sizeable shoals of 6 to 12 individuals in the [Dried Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)). 
 
-![GGE](https://cdn.discordapp.com/attachments/676288761830572084/676292538814038061/Garden.PNG)
+![GGE](https://i.imgur.com/HHJLjKR_d.png?maxwidth=640&shape=thumb&fidelity=high)
 
 Like regular garden eels, the Giant Garden Eels stands upright by anchoring a portion of their body to the sand below (though the actual mob lacks the rest of its body due to the unnecessity). They spend almost the entirety of their time slowly swaying around like some form of tall vegetation, making their territories an easily spotted, if not fascinating sight. However, despite their initial appearance, they will fiercely defend their turf from trespassers.
 
