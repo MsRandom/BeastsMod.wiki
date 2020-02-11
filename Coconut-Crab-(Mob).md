@@ -1,8 +1,8 @@
 Coconut crabs are small crustaceans added by Beasts. They can, in theory, spawn anywhere naturally as long as it is near a coconut tree.
 
-![The Cröb](https://cdn.discordapp.com/attachments/661423201741438977/661428068984029195/coconut.PNG)
+![The Cröb](https://i.imgur.com/2W9eKU8_d.png?maxwidth=640&shape=thumb&fidelity=high)
 
-A wordplay manifested, the Coconut crabs are simply moderately sized orange crabs who carries a whole coconut on their back. Likely not as a shell since the coconut is noted to be still edible.
+A wordplay manifested, the Coconut crabs are simply moderately sized orange crabs who carries a whole [coconut](https://github.com/MsRandom/BeastsMod/wiki/Coconut) on their back. Likely not as a shell since the coconut is noted to be still edible.
 
 Leaning on the more terrestrial side of the crab family, the Coconut Crab is capable of drowning.
 
