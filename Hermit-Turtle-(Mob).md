@@ -6,9 +6,9 @@ The Hermit Turtle hides under a highly unusual shell, sporting a distinct conica
 
 
 
-The Hermit Turtle does not attack, but it does have up to 16 HP/8 Hearts of health and a shell that is nigh-invulnerable to almost any kind of damage a player can inflict. Though this indestructibility is only under the condition that the turtle remains in its shell. 
+The Hermit Turtle does not attack, but it does have up to 16 HP/8 Hearts of health and a shell that is nigh-invulnerable to nearly all kind of damage a player can inflict. Though this indestructibility is only under the condition that the turtle remains in its shell. 
 
-Like most Dry Reef mobs, the Hermit Turtle cannot breathe underwater, though it is unknown if their shell can keep them from drowning. Ironically, they also do not swim well despite being turtles, possibly because they reef they inhabit is one in name only.
+Like most Dry Reef mobs, the Hermit Turtle can drown underwater, even with the protection of their armor. Ironically, they also do not swim very well despite being turtles, possibly because the reef they inhabit is one in name only.
 
 If managed to be killed, the Hermit Turtle has a 1/16 chance of dropping their [Hermit Shell](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell), a crafting item of some value. 
 
