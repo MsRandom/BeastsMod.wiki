@@ -16,7 +16,7 @@ They have six variants corresponding to the six vanilla tree types. Depending on
 
 Coral Branchies may spawn in the vicinity or from the destruction of a [Coral "plant"](https://github.com/MsRandom/BeastsMod/wiki/Coral) both natural and planted, but full Coral blocks do not affect their spawning.
 
-They come in five colors like their coral plant host. Each drops 1-2 Coral Saplings and 2-4 Coral mass of that color.
+They come in five colors like their coral plant host. Each drops 1-2 Coral Essence and 2-4 Coral Blocks of that color.
 
 * **Chorus Branchie**![...](https://cdn.discordapp.com/attachments/604231061622226978/676275132360163343/choroooss.png)
 
