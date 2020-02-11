@@ -20,6 +20,6 @@ They come in five colors like their coral plant host. Each drops 1-2 Coral Essen
 
 * **Chorus Branchie**![...](https://cdn.discordapp.com/attachments/604231061622226978/676275132360163343/choroooss.png)
 
-Chorus Branchie can be found around or after cutting down any Chorus Plant. They are the most elusive Branchie type and only comes in one variant.
+Chorus Branchie can be found after cutting down any Chorus Plant. They are the most elusive Branchie type and only comes in one variant.
 
 Their drops include 1-2 Chorus Flowers and 2-4 Chorus Fruits.
