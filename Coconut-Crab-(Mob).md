@@ -8,8 +8,8 @@ Leaning on the more terrestrial side of the crab family, the Coconut Crab is cap
 
 They hide immobile and burrowed in the sands around coconut trees - generated or sapling-grown - leaving only the top of their chosen coconut visible, virtually indistinguishable from other fallen coconuts around it. Should the crab be disturbed in this state it will retaliate by pinching the offender once before scurrying away, eventually re-burrowing elsewhere if left alone.
 
-Despite their small size, the coconut crabs have 10 HP/5 Hearts of health, and cannot be conventionally damaged while they are inert. Meaning that in most cases the Coconut crab will get to hit the plater first with a pinch that deals 2 HP/2 Hearts of damage. Fortunately, this is the extent of their attack; afterward, the Coconut Crab is neutral.
+Despite their small size, the coconut crabs have 10 HP/5 Hearts of health, and cannot be conventionally damaged while they are inert. Meaning that in most cases the Coconut crab will get to hit the plater first with a pinch that deals 2 HP/1 Hearts of damage. Fortunately, this is the extent of their aggresion as afterward, the Coconut Crab becomes neutral.
 
 The coconut they carry can only be harvested as a mob drop, this kills the crab. An additional of 1-3 Crab legs can be dropped also, which are moderately good food items.
 
-For its special ability, the crab uses a sword. Similar to a Zombie, the Coconut crab can pick up any dropped items identified as swords on the ground and wield them with corresponding damage; only dropping them upon death. Whether they can spawn naturally armed remains inconclusive. 
+For its special ability, the crab uses a sword. Similar to a Zombie, the Coconut crab can pick up any dropped items identified as swords on the ground and wield them with corresponding damage; and only upon death that they drop their weapon. Whether they can spawn naturally armed remains inconclusive. 
