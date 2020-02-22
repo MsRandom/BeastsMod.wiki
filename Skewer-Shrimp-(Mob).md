@@ -4,6 +4,6 @@ Skewer Shrimps are small but feisty crustaceans that scuttle among the sands of 
 
 By virtue of convergent evolution, the bright red Skewer Shrimp heavily resembles scorpions in both appearance and behavior. Though they are slightly more tolerant to human pressence than their arachnid counterpart, if barely, Skewer Shrimps will retaliate if threatned regardless.
 
-Despite their diminutive size, the Skewer Shrimp can witstand 8 HP/4 Hearts of damage. Unless immediately killed in one hit, the shrimp and its nearby brethen will retaliate with each able to deal 1 HP/0.5 Heart of damage alongside a mild Poison effect.
+Despite their diminutive size, the Skewer Shrimp can witstand 8 HP/4 Hearts of damage. Unless immediately killed in one hit, the shrimp and all of its kind in the area will start to retaliate with each able to deal 1 HP/0.5 Heart of damage alongside a mild Poison effect.
 
 Despite their potential danger especially in large groups, the Skewer Shrimp meat they drop upon death makes for a good food source.
