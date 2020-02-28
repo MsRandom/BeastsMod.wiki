@@ -4,6 +4,6 @@ Coconut palm trees are one of the new types of tree added in Beasts, they can na
 
 The Log type for the coconut palm trees are
 
-* **Uses:**
+* **Usage:**
 
 * **Coconuts:**
