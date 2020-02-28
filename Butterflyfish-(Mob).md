@@ -1,4 +1,4 @@
-The butterflyfish is a passive airborne mob, small groups of them flutter around the Dry Reef, usually consisting of 2-4 individuals.
+The butterflyfish is a passive airborne mob, small groups of them flutter around the [Dry Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)), usually consisting of 2-4 individuals.
 
 ![I'm a beautiful butterfly!](https://i.imgur.com/JVsX1hs_d.png?maxwidth=640&shape=thumb&fidelity=high)
 
