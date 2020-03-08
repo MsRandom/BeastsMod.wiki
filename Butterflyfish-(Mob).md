@@ -10,4 +10,4 @@ Like most Dry Reef Mobs, the Butterflyfish can drown, usually when their flying 
 
 With only 1 Heart/2 HP of health as their statistics, the butterflyfish's capacity for battle is nonexistent. Though, like bats, their erratic flight patterns make actually hitting them rather difficult.
 
-The Butterflyfish drop their wings on death.
+The Butterflyfish drop their wings on death. Which can be crafted into a food item, the [Fairy Bread.]()
