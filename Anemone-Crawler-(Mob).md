@@ -8,6 +8,6 @@ Like many Dry Reef Creatures, they can drown very easily.
 
 Overall, the Anemone Crawler has a moderate 10 HP/5 Hearts of Health, but no means to fend for themselves except legging it. They are, however, immune to the effects of poison.
 
-Killing the Anemone crawler yields no drops and no benefits. But they can be lead around and fed with any type of meat, the later action will occasionally produce Food Scraps - a key item in interacting with the [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone).
+Killing the Anemone crawler yields no drops and no benefits. But they can be bred with any type of raw meat, this action will produce Food Scraps - a key item in interacting with the [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone) - with a chance of 25%.
 
-Alongside producing Food Scraps, feeding two Anemone Crawler will also breed them. This may allow the player to obtain other variants of the creature.
+Alongside producing Food Scraps, selective breeding an Anemone Crawler could spawn new variants of the creature.
