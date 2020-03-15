@@ -24,6 +24,5 @@ Being one of the richest biomes the mod has to offer, the Dry Reef offers plenty
 - [Land Coral](https://github.com/MsRandom/BeastsMod/wiki/Coral)
 - [Giant Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell)
 - [Giant Anemones](https://github.com/MsRandom/BeastsMod/wiki/Anemone)
-- Hollow Rock Forms
 
 The Dried Reef can be found in default Minecraft worlds like any other biomes, even RTG worlds created with the Realistic Terrain Generation mod. The "Beasts Biomes" world type, will guarantee the generation of the Dried Reef alongside the mod's other biomes. 
