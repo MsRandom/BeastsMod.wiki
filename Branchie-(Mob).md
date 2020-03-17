@@ -6,19 +6,22 @@ Having 4 HP/2 Hearts in health and 1 HP/0.5 hearts of damage per hit, a single B
 
 As of current, there are three main categories to the Branchie.
 
-* **Wood Branchie**![We are going t](https://cdn.discordapp.com/attachments/604231061622226978/676275100412280832/all.png)
+# Wood Branchie
+![We are going t](https://cdn.discordapp.com/attachments/604231061622226978/676275100412280832/all.png)
 
 Wood Branchies can be spawned from either chopping down or being near any of the vanilla trees, generated or grown. Even logs or leaves blocks directly placed by the player spawn Branchies.
 
 They have six variants corresponding to the six vanilla tree types. Depending on their type, a Wood Branchie drops 1-2 of any sapling and 2-4 sticks when slain.
 
-* **Coral Branchie**![To beat you to death](https://cdn.discordapp.com/attachments/604231061622226978/676275054144913473/nnanna.png)
+# Coral Branchie
+![To beat you to death](https://cdn.discordapp.com/attachments/604231061622226978/676275054144913473/nnanna.png)
 
 Coral Branchies may spawn in the vicinity or from the destruction of a [Coral "plant"](https://github.com/MsRandom/BeastsMod/wiki/Coral) both natural and planted, but full Coral blocks do not affect their spawning.
 
 They come in five colors like their coral plant host. Each drops 1-2 Coral Essence and 2-4 Coral Blocks of that color.
 
-* **Chorus Branchie**![...](https://cdn.discordapp.com/attachments/604231061622226978/676275132360163343/choroooss.png)
+#Chorus Branchie
+![...](https://cdn.discordapp.com/attachments/604231061622226978/676275132360163343/choroooss.png)
 
 Chorus Branchie can be found after cutting down any Chorus Plant. They are the most elusive Branchie type and only comes in one variant.
 
