@@ -12,4 +12,4 @@ Coconut palm trees are one of the new types of trees added in Beasts, they can n
 
 *Crafting:* With the Palm Logs, the player can produce Palm Wood Planks and all associated building blocks of the Palm wood type.
 
-*Coconuts:* When harvested, the coconuts become a type of [foodstuff](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut) as well as an integral ingredient for the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coconade).
+*Coconuts:* When harvested, the coconuts become a type of [foodstuff](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut) as well as an integral ingredient for the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade).
