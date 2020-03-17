@@ -37,7 +37,7 @@ Not meant for the player, the Meat Scraps are a byproduct of feeding and breedin
 ## Skewer Shrimp Meat
 Obtained from killing [the mob](https://github.com/MsRandom/BeastsMod/wiki/Skewer-Shrimp-(Mob)), Skewer Shrimp meat comes in both their raw and cooked versions. 
 
-Eaten raw, the meat restores Hunger and Saturation without any side effects. But a cooked Skewer Shrimp meat restores a significant Hunger and Saturation more.
+Eaten raw, the meat restores Hunger and Saturation but inflicts the Hunger potion effect for 30 seconds/600 ticks at multiplier 1. cooked Skewer Shrimp meat restores a significant Hunger and Saturation more.
 ### Shrimp Kebab
 By using one stick and one raw Skewer Shrimp Meat in the crafting grid, the player can obtain one Raw Shrimp Kebab, which in turn can be cooked.
 
