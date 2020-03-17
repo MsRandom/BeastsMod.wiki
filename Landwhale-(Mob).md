@@ -12,7 +12,7 @@ Like most Dried Reef mobs, the Landwhale can neither swim very well or breathe u
 
 The player can interact with the Landwhale with shears, which will yield them a random amount of coral mass. This can be repeated every 24000 ticks or two Minecraft days. Killing them will also drop the same items, but otherwise does not offer any extra benefits. 
 
-The Landwhale's most outstanding use is that they can be tamed and ridden much like a horse. Taming them requires feeding the landwhale a certain food item, [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Coconut), until confirmed by heart particles. At which point they can be equipped with a saddle - should they already be sheared previously - and ridden. Note that the saddles will prevent the corals from regrowing naturally.
+The Landwhale's most outstanding use is that they can be tamed and ridden much like a horse. Taming them requires feeding the landwhale a certain food item, [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut-Juice), until confirmed by heart particles. At which point they can be equipped with a saddle - should they already be sheared previously - and ridden. Note that the saddles will prevent the corals from regrowing naturally.
 
 As a mount, the Landwhale is nowhere near as agile as a horse, but their sheer size and health pool essentially make them a moving fortress capable of keeping out most harm, from [Vile Eels](https://github.com/MsRandom/BeastsMod/wiki/Vile-Eel-(Mob)) to skeletons.
 Alternatively, their capacity to carry up to two players and a chest also offers a fairly efficient means of mass transport. 
