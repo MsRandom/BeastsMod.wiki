@@ -8,7 +8,7 @@ In the wild, Pufferpups have 8 HP/4 Hearts of health, but this doubles to 16 HP/
 
 Thus far, The Pufferpup is the only known Dry Reef mob to be able to breathe underwater as well as on land.
 
-Being the oldest mob in the mod, the Pufferpup comes with a wide variety of features and utility. One of which is the ability to tame one by feeding them [Leafy Bones](https://github.com/MsRandom/BeastsMod/wiki/Leafy-Bone) until they emit heart particles. Tamed Pufferpups shares many functionalities with Vanilla wolves, but the utility of their inflation attack against many types of enemies makes them an equally unique and helpful companion. Unlike wolves, however, their breeding can only be done with spider eyes.
+Being the oldest mob in the mod, the Pufferpup comes with a wide variety of features and utility. One of which is the ability to tame one by feeding them [Leafy Bones](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Leafy-Bone) until they emit heart particles. Tamed Pufferpups shares many functionalities with Vanilla wolves, but the utility of their inflation attack against many types of enemies makes them an equally unique and helpful companion. Unlike wolves, however, their breeding can only be done with spider eyes.
 
 Along with their practical use, the Pufferpup comes with some cosmetic features as well. They can dance if a playing Jukebox is in their vicinity just like a parrot, or obtain a pair of sunglasses if named "Bufford" with a nametag, uppercase not required.
 
