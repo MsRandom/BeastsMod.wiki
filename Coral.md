@@ -1,0 +1,15 @@
+The land Coral is an amphibious counterpart to the Corals found in Minecraft oceans. They can be found in the [Dry Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)) generating as both full block clusters and tall branching stags.
+
+Like some other unique generations in the biome, the Corals technically fall under the category of fauna.
+
+* **Materials:**
+
+*Coral:* As opposed to the vanilla Coral block Land Corals do not die in contact with either water or air, and are distinguished based on their color, that being Yellow, Red, Blue, Pink, and Purple. Otherwise, they share the same block properties.
+
+*Coral Plant:* Like the land Coral block, the Plant can generate as five different variants. They grow in a fashion similar to Chorus plants and can be harvested in much the same way. Each plant block broken can drop 0-1 Coral block or Coral Essence of the corresponding color.
+
+* **Usage:**
+
+*Planting:* Coral saplings can be crafted by putting together some Coral Essence and Coral blocks in the crafting grid. The sapling can then be planted on a block of Sand and grow naturally much like a tree, or even accelerated with Bone Meal.
+
+*Miscellaneous:* With many times the length of a vanilla tree on average, it is almost guaranteed that breaking a Coral plant will spawn a [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob)#Coral-Branchie). If planned correctly, a Coral plant farm can double as a minor mob farm.
