@@ -10,6 +10,8 @@ Like some other unique generations in the biome, the Corals technically fall und
 
 * **Usage:**
 
-*Planting:* Coral saplings can be crafted by putting together some Coral Essence and Coral blocks in the crafting grid. The sapling can then be planted on a block of Sand and grow naturally much like a tree, or even accelerated with Bone Meal.
+*Growing:* Coral saplings can be crafted by putting together some Coral Essence and Coral blocks in the crafting grid. The sapling can then be planted on a block of Sand and grow naturally much like a tree, or even accelerated with Bone Meal.
+
+*Crafting:*
 
 *Miscellaneous:* With many times the length of a vanilla tree on average, it is almost guaranteed that breaking a Coral plant will spawn a [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob)#Coral-Branchie). If planned correctly, a Coral plant farm can double as a minor mob farm.
