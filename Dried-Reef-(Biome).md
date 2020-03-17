@@ -19,7 +19,7 @@ Being one of the richest biomes the mod has to offer, the Dry Reef offers plenty
 - [Trimola](https://github.com/MsRandom/BeastsMod/wiki/Trimola-(Mob))
 
 **Unique generation**
-- [Palm Trees (Coconut)](https://github.com/MsRandom/BeastsMod/wiki/Coconut)
+- [Palm Trees (Coconut)](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm)
 - [Jellywood "Trees"](https://github.com/MsRandom/BeastsMod/wiki/Jelly-Wood)
 - [Land Coral](https://github.com/MsRandom/BeastsMod/wiki/Coral)
 - [Giant Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell)
