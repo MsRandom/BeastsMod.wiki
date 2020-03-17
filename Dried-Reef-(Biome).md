@@ -7,7 +7,7 @@ Being one of the richest biomes the mod has to offer, the Dry Reef offers plenty
 - [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob))
 - [Legfish](https://github.com/MsRandom/BeastsMod/wiki/Legfish-(Mob))
 - [Pufferpup](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob))
-- [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob))
+- [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob)#Coral-Branchie)
 - [Giant Garden Eel](https://github.com/MsRandom/BeastsMod/wiki/Giant-Garden-Eel-(Mob))
 - [Anemone Crawler](https://github.com/MsRandom/BeastsMod/wiki/Anemone-Crawler-(Mob))
 - [Hermit Turtle](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Turtle-(Mob))
