@@ -15,8 +15,7 @@ The coconut is a foodstuff obtained through either a [Coconut Palm tree](https:/
 
 The coconut restores a decent 1.5 Points of Hunger and Saturation, but cannot be stacked. Lowering its overall value as a food source.
 
-Aside from its nutritional uses, the player can also throw the Coconut by pressing Shift+Rightclick, alluding to its use as the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade)
-
+Aside from its nutritional uses, the player can also throw the Coconut by pressing Shift+Rightclick, alluding to its use as the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade).
 ### Coconut Juice
 Coconut Juice is a further processed form of the Coconut, two of the item can be obtained by putting one Coconut in the crafting grid with any type of sword. 
 
@@ -25,12 +24,25 @@ Like the Coconut, they can be consumed to restore Hunger and Saturation, but the
 The most notable use of the Coconut Juice is for the taming of the [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) and the production of [Coconut bowls](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Bowl).
 
 ## Fairy Bread
+The Fairy Bread is a foodstuff crafted from the wings of the [Butterflyfish](https://github.com/MsRandom/BeastsMod/wiki/Butterflyfish-(Mob)) and a Bread.
+
+Not just restoring Hunger and Saturation, the Fairy Bread can also grant the player 5 hearts of Instant Health on consumption. Making them one of the most useful food items in the mod.
 
 ## Leafy Bone
+Not a food item consumable by humans, the Leafy bone is an item with the purpose of domesticating the [Pufferpup](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob)). The item can be crafted with a Bone and any type of vanilla Leaves blocks.
 
 ## Meat Scraps
+Not meant for the player, the Meat Scraps are a byproduct of feeding and breeding the [Anemone Crawler](https://github.com/MsRandom/BeastsMod/wiki/Anemone-Crawler-(Mob)) that can only be consumed by the [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone).
 
 ## Skewer Shrimp Meat
+Obtained from killing [the mob](https://github.com/MsRandom/BeastsMod/wiki/Skewer-Shrimp-(Mob)), Skewer Shrimp meat comes in both their raw and cooked versions. 
+
+Eaten raw, the meat restores Hunger and Saturation without any side effects. But a cooked Skewer Shrimp meat restores a significant Hunger and Saturation more.
 ### Shrimp Kebab
+By using one stick and one raw Skewer Shrimp Meat in the crafting grid, the player can obtain one Raw Shrimp Kebab, which in turn can be cooked.
+
+Despite using the same amount of shrimp, both the raw and cooked Shrimp Kebab restores Hunger and Saturation more than their unprocessed counterpart. This means that with only a stable supply of sticks, the Shrimp Kebab can become a far more viable and effective food source.
+
+The stick disappear after consuming the item, raising questions as to where it has went.
 
 ## Vile Eel Chop
