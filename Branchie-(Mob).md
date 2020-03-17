@@ -20,7 +20,7 @@ Coral Branchies may spawn in the vicinity or from the destruction of a [Coral "p
 
 They come in five colors like their coral plant host. Each drops 1-2 Coral Essence and 2-4 Coral Blocks of that color.
 
-#Chorus Branchie
+# Chorus Branchie
 ![...](https://cdn.discordapp.com/attachments/604231061622226978/676275132360163343/choroooss.png)
 
 Chorus Branchie can be found after cutting down any Chorus Plant. They are the most elusive Branchie type and only comes in one variant.
