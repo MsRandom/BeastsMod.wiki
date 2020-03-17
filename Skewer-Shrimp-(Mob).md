@@ -6,4 +6,4 @@ By virtue of convergent evolution, the bright red Skewer Shrimp heavily resemble
 
 Despite their diminutive size, the Skewer Shrimp can witstand 8 HP/4 Hearts of damage. Unless immediately killed in one hit, the shrimp and all of its kind in the area will start to retaliate with each able to deal 1 HP/0.5 Heart of damage.
 
-Despite the harm they can inflict especially in large groups, the Skewer Shrimp meat they drop upon death makes for a good food source.
+Despite the harm they can inflict especially in large groups, the [Skewer Shrimp meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Skewer-Shrimp-Meat) they drop upon death makes for a good food source.
