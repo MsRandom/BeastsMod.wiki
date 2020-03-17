@@ -46,6 +46,6 @@ Despite using the same amount of shrimp, both the raw and cooked Shrimp Kebab re
 The stick disappears after consuming the item, raising questions as to where it has gone.
 
 ## Vile Eel Chop
-Vile Eel chops are the only drop this far from the [Vile Eel](https://github.com/MsRandom/BeastsMod/wiki/Vile-Eel-(Mob)) sub-boss. They come in both the uncooked and cooked variant.
+Vile Eel chops are the only drop this far from the [Vile Eel](https://github.com/MsRandom/BeastsMod/wiki/Vile-Eel-(Mob)) sub-boss. They come in both the uncooked and cooked variants.
 
 When uncooked, the Vile Eel Chop restores a little Hunger and Saturation. But cooking them allows the food to provide up to points of Hunger and Saturation. A moderately good food item, but nothing too outstanding overall.
