@@ -43,6 +43,9 @@ By using one stick and one raw Skewer Shrimp Meat in the crafting grid, the play
 
 Despite using the same amount of shrimp, both the raw and cooked Shrimp Kebab restores Hunger and Saturation more than their unprocessed counterpart. This means that with only a stable supply of sticks, the Shrimp Kebab can become a far more viable and effective food source.
 
-The stick disappear after consuming the item, raising questions as to where it has went.
+The stick disappears after consuming the item, raising questions as to where it has gone.
 
 ## Vile Eel Chop
+Vile Eel chops are the only drop this far from the [Vile Eel](https://github.com/MsRandom/BeastsMod/wiki/Vile-Eel-(Mob)) sub-boss. They come in both the uncooked and cooked variant.
+
+When uncooked, the Vile Eel Chop restores a little Hunger and Saturation. But cooking them allows the food to provide up to points of Hunger and Saturation. A moderately good food item, but nothing too outstanding overall.
