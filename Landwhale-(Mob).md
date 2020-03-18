@@ -6,9 +6,9 @@ As their name may imply, the Landwhale almost identically resembles a typical ce
 
 Gentle giants by nature, the landwhale spend their time slowly wandering the Reef without fear of predation for the virtue of their sheer size. They occasionally also localize very distinct cries, which will be one of the first cues of their presence. 
 
-Like most Dried Reef mobs, the Landwhale can neither swim very well or breathe underwater.
-
 In the wild, they possess 40 HP - or 20 full hearts of health (this rises to be up to 60 HP/30 hearts upon being tamed). But have no means to actually inflict any damage, opting to panic and run away should a threat arise. 
+
+Like most Dried Reef mobs, the Landwhale can neither swim very well or breathe underwater.
 
 The player can interact with the Landwhale with shears, which will yield them a random amount of coral mass. This can be repeated every 24000 ticks or two Minecraft days. Killing them will also drop the same items, but otherwise does not offer any extra benefits. 
 
