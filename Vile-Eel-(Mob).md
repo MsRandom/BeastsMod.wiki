@@ -8,9 +8,9 @@ Unlike many creatures of the Dried Reef, the Vile Eel bears an exceptionally mon
 
 Despite their lumbering gait and telegraphing bellows, few except the occasional [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) can survive their aggression.
 
-Fortunately, they are exclusively nocturnal predators, and will quickly despawn under direct sunlight. Another thing is water, which also affects them like it does most mobs in the Reef; they swim very slowly and can drown underwater. 
-
 As a Sub-boss, the Vile Eel's health is at 50 HP/25 Hearts, the highest among natural occurring mobs in the Dry Reef and somewhere among the top with other monsters in the Abyss. Alongside that, the Vile Eel is capable of devouring virtually anything it sees whole, securing them firmly between its teeth under the constant effect of suffocation damage; 1 heart-per-second/20-ticks. Unlike regular melee damage dealt by most mobs, the crushing bite force can be lethal against stronger armors and even shields. 
+
+Fortunately, they are exclusively nocturnal predators, and will quickly despawn under direct sunlight. Another thing is water, which also affects them like it does most mobs in the Reef; they swim very slowly and can drown underwater. 
 
 In a combat situation, the best strategy against the Vile Eel would be to kite their massive body without actually letting them approach; or failing that, pack enough of a punch to deal at least double the amount of damage the Vile Eel is inflicting, as their means of offense leaves them wide open to retaliation. Also, pressing the Shift key can dislodge the player from the Vile Eel, but unless timed precisely it is at best delaying the inevitable.
 
