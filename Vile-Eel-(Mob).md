@@ -4,7 +4,9 @@ In the former, a Vile Eel can scarcely spawn if it is both nighttime and the art
 
 ![The Vile Eel](https://i.imgur.com/BpLklHw_d.png?maxwidth=640&shape=thumb&fidelity=high)
 
-Unlike many creatures of the Dried Reef, the Vile Eel bears an exceptionally monstrous countenance that makes them resemble less an actual eel and more of an ancient Crocodylomorph. An armor of coal-black scales and a gleaming maw that took up to 25% of its body length very clearly denotes the eel's place on the food chain. And despite their lumbering gait, few except the occasional [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) can survive their aggression.
+Unlike many creatures of the Dried Reef, the Vile Eel bears an exceptionally monstrous countenance that makes them resemble less an actual eel and more of an ancient Crocodylomorph. An armor of coal-black scales and a gleaming maw that took up to 25% of its body length very clearly denotes the eel's place on the food chain. 
+
+Despite their lumbering gait and telegraphing bellows, few except the occasional [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) can survive their aggression.
 
 Fortunately, they are exclusively nocturnal predators, and will quickly despawn under direct sunlight. Another thing is water, which also affects them like it does most mobs in the Reef; they swim very slowly and can drown underwater. 
 
