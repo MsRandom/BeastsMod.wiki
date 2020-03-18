@@ -2,7 +2,7 @@ Slime slugs are colorful invertebrates that can be found in the [Dry Reef](https
 
 ![Squish](https://i.imgur.com/W0SOo1s_d.png?maxwidth=640&shape=thumb&fidelity=high)
 
-Visually the Slime Slug holds a strong resemblance to their nudibranch relative, but with a developed pair of eyes and obvious size difference. All four of their variants also possesses traits of various sea slug species.
+Visually the Slime Slug holds a strong resemblance to their nudibranch relative, but with a developed pair of eyes and obvious size difference. All four of their variants also possess combined traits of various sea slug species.
 
 Moreover, due to their terrestrial lifestyle, the slime they secrete to maintain moisture and locomotion has earned them their name.
 
