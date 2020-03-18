@@ -6,6 +6,6 @@ Like regular garden eels, the Giant Garden Eels stands upright by anchoring a po
 
 The eels can take to 20 HP/10 Hearts of damage and does not suffer from knockback while also having no collision to speak of. They attack all possible threats except the [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) by quickly slamming their head into the ground like a hammer, dealing 4 HP/2 Hearts of damage to the target, though it is not constant and requires a brief wind-up time from the eel.
 
-Despite looking almost identical to their aquatic counterpart, drawing can still kill them. As with most mobs in the Dry Reef.
+Despite looking almost identical to their aquatic counterpart, drowning can still kill them. As with most mobs in the Dry Reef.
 
 As a whole, the Giant Garden Eel exists as a sort of environmental hazard in the Reef. They currently have no special drop and can easily be avoided, so steering clear of their land is reckoned. Though being known for attacking almost anything, eel territories can become good shortcuts to take if one wishes to take some hostile mobs off their tail.
