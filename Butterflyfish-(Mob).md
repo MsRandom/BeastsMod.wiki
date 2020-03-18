@@ -6,8 +6,8 @@ Despite sharing a name, the butterflyfish differs greatly from their aquatic cou
 
 Currently, four known variants of the butterflyfish can be found, each with different wing patterns and colors of blue, white, green and orange.
 
-Like most Dry Reef Mobs, the Butterflyfish can drown, usually when their flying got them underwater for too long.
-
 With only 1 Heart/2 HP of health as their statistics, the butterflyfish's capacity for battle is nonexistent. Though, like bats, their erratic flight patterns make actually hitting them rather difficult.
+
+Like most Dry Reef Mobs, the Butterflyfish can drown, usually when their flying got them underwater for too long.
 
 The Butterflyfish drop their wings on death. Which can be crafted into a food item, the [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Fairy-Bread).
