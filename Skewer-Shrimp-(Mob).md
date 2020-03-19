@@ -8,4 +8,4 @@ Despite their diminutive size, the Skewer Shrimp can withstand 8 HP/4 Hearts of 
 
 The presence of what is seemingly fins on the end of their stinger does not affect the fact that they also are terrible swimmers and can drown like most mobs in the biome.
 
-Despite the harm they can inflict especially in large groups, the [Skewer Shrimp meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Skewer-Shrimp-Meat) they drop upon death makes for a good food source.
+Despite the harm they can inflict especially in large groups, the [meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Skewer-Shrimp-Meat) they drop upon death makes for a good food source.
