@@ -3,7 +3,7 @@ Like any decent mod, Beasts offer the player an opportunity to explore the furth
 ##### Table of content
 * [Coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut)
   * [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice)
-* [Crab Leg](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice))
+* [Crab Leg](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice)
 * [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Fairy-Bread)
 * [Leafy Bone](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Leafy-Bone)
 * [Meat Scraps](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Meat-Scraps)
