@@ -2,7 +2,7 @@ The Scallop is a hostile airborne mob of Beasts. While they are to naturally spa
 
 ![Waka waka waka waka](https://i.imgur.com/fUYyPhh_d.png?maxwidth=640&shape=thumb&fidelity=high)
 
-At first glance, they bear no difference in appearance to regular scallops, but their obvious feats of aviation points to the contrary. It is by their long-distance traveling that they are virtually nomadic in and, and along the way willing to mow down anything they consider a threat.
+At first glance, they bear no difference in appearance to regular scallops, but their obvious feats of aviation points to the contrary. It is by their long-distance traveling that they are virtually nomadic, willing to mow down anything they consider a threat along the way.
 
 Despite their small size, the Scallop's shell allows it to take up to 8 HP/4 Hearts of damage. Naturally, as a hostile mob, they will also attempt to attack the player on sight, even if they can only deal 1 HP/0.5 Hearts of damage.
 
