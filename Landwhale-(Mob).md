@@ -17,4 +17,4 @@ The Landwhale's most outstanding use is that they can be tamed and ridden much l
 As a mount, the Landwhale is nowhere near as agile as a horse, but their sheer size and health pool essentially make them a moving fortress capable of keeping out most harm, from [Vile Eels](https://github.com/MsRandom/BeastsMod/wiki/Vile-Eel-(Mob)) to skeletons.
 Alternatively, their capacity to carry up to two players and a chest also offers a fairly efficient means of mass transport. 
 
-As an extra cosmetic feature, the Landwhale will initiate a game of fetch with the player if thrown a [coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice).
+As an extra cosmetic feature, the Landwhale will initiate a game of fetch with the player if thrown a [coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut).
