@@ -16,13 +16,13 @@ The coconut is a foodstuff obtained through either a [Coconut Palm tree](https:/
 
 The coconut restores a decent 1.5 Points of Hunger and Saturation, but cannot be stacked. Lowering its overall value as a food source.
 
-Aside from its nutritional uses, the player can also throw the Coconut by pressing Shift+Rightclick, alluding to its use as the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade).
+Aside from its nutritional uses, the player can also throw the Coconut by pressing Shift+Rightclick, alluding to its use as the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade-(Item)).
 ### Coconut Juice
 Coconut Juice is a further processed form of the Coconut, two of the item can be obtained by putting one Coconut in the crafting grid with any type of sword. 
 
 Like the Coconut, they can be consumed to restore Hunger and Saturation, but they can at least be stacked to two at a time.
 
-The most notable use of the Coconut Juice is for the taming of the [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) and the production of [Coconut bowls](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Bowl).
+The most notable use of the Coconut Juice is for the taming of the [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) and the production of [Coconut bowls](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Bowl-(Item)).
 
 ## Fairy Bread
 The Fairy Bread is a foodstuff crafted from the wings of the [Butterflyfish](https://github.com/MsRandom/BeastsMod/wiki/Butterflyfish-(Mob)) and a Bread.
