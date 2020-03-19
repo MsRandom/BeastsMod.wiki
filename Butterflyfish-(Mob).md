@@ -10,4 +10,4 @@ With only 1 Heart/2 HP of health as their statistics, the butterflyfish's capaci
 
 Like most Dry Reef Mobs, the Butterflyfish can drown, usually when their flying got them underwater for too long.
 
-The Butterflyfish drop their wings on death. Which can be crafted into a food item, the [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Fairy-Bread).
+The Butterflyfish drop their wings on death. Which can be crafted into a food item, the [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Fairy-Bread).
