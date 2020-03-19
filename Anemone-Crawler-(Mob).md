@@ -1,4 +1,4 @@
-Anemone Crawlers are yet another inhabitant of the [Dry Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)), though they are the only mob that cannot spawn unless atop a [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone), usually in groups of 1-3.
+Anemone Crawlers are yet another inhabitant of the [Dry Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)), though they are the only mob that cannot spawn unless atop a [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Structure)), usually in groups of 1-3.
 
 ![NEMO!!!](https://i.imgur.com/fTjXojN_d.png?maxwidth=640&shape=thumb&fidelity=high)
 
