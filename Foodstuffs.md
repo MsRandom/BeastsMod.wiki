@@ -2,12 +2,12 @@ Like any decent mod, Beasts offer the player an opportunity to explore the furth
 
 ##### Table of content
 * [Coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut)
-* [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut-Juice)
+  * [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut-Juice)
 * [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Fairy-Bread)
 * [Leafy Bone](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Leafy-Bone)
 * [Meat Scraps](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Meat-Scraps)
 * [Skewer Shrimp Meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Skewer-Shrimp-Meat)
-* [Shrimp Kebab](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Shrimp-Kebab)
+  * [Shrimp Kebab](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Shrimp-Kebab)
 * [Vile Eel Chop](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Vile-Eel-Chop)
 
 ## Coconut
