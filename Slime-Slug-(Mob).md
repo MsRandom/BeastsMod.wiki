@@ -8,6 +8,6 @@ Moreover, due to their terrestrial lifestyle, the slime they secrete to maintain
 
 6 HP/3 Hearts are all there is to their health, and they have no means to defend themselves from the player except attempting to flee, despite their below average movement speed.
 
-It should also be mentioned that like slugs, just because they require moisture to breathe doesn't mean they can't drown.
+Also similar to most species of terrestrial slugs, just because they require moisture to breathe doesn't mean they can't drown.
 
-While their main purpose is to be an environmental ambiance, a dead Slime Slug does provide resources in the form of Slime Balls. 
+While it is clear their main purpose is to be an environmental ambiance with no outstanding utility, a dead Slime Slug does provide resources in the form of Slime Balls. 
