@@ -1,17 +1,18 @@
 Like any decent mod, Beasts offer the player an opportunity to explore the furthest reaches of the culinary world, for the mundane, the useful, or the plain bizarre.
 
 ##### Table of content
-* [Coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut)
-  * [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Coconut-Juice)
-* [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Fairy-Bread)
-* [Leafy Bone](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Leafy-Bone)
-* [Meat Scraps](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Meat-Scraps)
-* [Skewer Shrimp Meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Skewer-Shrimp-Meat)
-  * [Shrimp Kebab](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Shrimp-Kebab)
-* [Vile Eel Chop](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs#Vile-Eel-Chop)
+* [Coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut)
+  * [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice)
+* [Crab Leg](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice))
+* [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Fairy-Bread)
+* [Leafy Bone](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Leafy-Bone)
+* [Meat Scraps](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Meat-Scraps)
+* [Skewer Shrimp Meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Skewer-Shrimp-Meat)
+  * [Shrimp Kebab](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Shrimp-Kebab)
+* [Vile Eel Chop](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Vile-Eel-Chop)
 
 ## Coconut
-The coconut is a foodstuff obtained through either a [Coconut Palm tree](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm) or by the death of a [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob)).
+The coconut is a foodstuff obtained through either a [Coconut Palm tree](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm-(Resource)) or by the death of a [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob)).
 
 The coconut restores a decent 1.5 Points of Hunger and Saturation, but cannot be stacked. Lowering its overall value as a food source.
 
@@ -32,7 +33,7 @@ Not just restoring Hunger and Saturation, the Fairy Bread can also grant the pla
 Not a food item consumable by humans, the Leafy bone is an item with the purpose of domesticating the [Pufferpup](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob)). The item can be crafted with a Bone and any type of vanilla Leaves blocks.
 
 ## Meat Scraps
-Not meant for the player, the Meat Scraps are a byproduct of feeding and breeding the [Anemone Crawler](https://github.com/MsRandom/BeastsMod/wiki/Anemone-Crawler-(Mob)) that can only be consumed by the [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone).
+Not meant for the player, the Meat Scraps are a byproduct of feeding and breeding the [Anemone Crawler](https://github.com/MsRandom/BeastsMod/wiki/Anemone-Crawler-(Mob)) that can only be consumed by the [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Structure)).
 
 ## Skewer Shrimp Meat
 Obtained from killing [the mob](https://github.com/MsRandom/BeastsMod/wiki/Skewer-Shrimp-(Mob)), Skewer Shrimp meat comes in both their raw and cooked versions. 
