@@ -10,6 +10,6 @@ The Hermit Turtle does not attack, but it does have up to 16 HP/8 Hearts of heal
 
 Like most Dry Reef mobs, the Hermit Turtle can drown underwater, even with the protection of their armor. Ironically, they also do not swim very well despite being turtles, possibly because the reef they inhabit is one in name only.
 
-If managed to be killed, the Hermit Turtle has a 1/16 chance of dropping their [Hermit Shell](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell), a crafting item of some value. 
+If managed to be killed, the Hermit Turtle has a 1/16 chance of dropping their [Hermit Shell](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell-(Item)), a crafting item of some value. 
 
 One of the most effective means to bypass the Hermit Turtle's defenses is through ranged weaponry, though more creative approaches can be used if the resources are not available.
