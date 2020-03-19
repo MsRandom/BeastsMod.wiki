@@ -22,7 +22,7 @@ Being one of the richest biomes the mod has to offer, the Dry Reef offers plenty
 - [Palm Trees (Coconut)](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm-(Resource))
 - [Jellywood "Trees"](https://github.com/MsRandom/BeastsMod/wiki/Jelly-Wood-(Resource))
 - [Land Coral](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource))
-- [Giant Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Resource))
-- [Giant Anemones](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Resource))
+- [Giant Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Structure))
+- [Giant Anemones](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Structure))
 
 The Dried Reef can be found in default Minecraft worlds like any other biomes, even RTG worlds created with the Realistic Terrain Generation mod. The "Beasts Biomes" world type, will guarantee the generation of the Dried Reef alongside the mod's other biomes. 
