@@ -1,3 +1,5 @@
+**Navigation**
+***
 * [Home](https://github.com/MsRandom/BeastsMod/wiki)
   * [Biomes](https://github.com/MsRandom/BeastsMod/wiki/Biomes)
   * [Mobs](https://github.com/MsRandom/BeastsMod/wiki/Mobs)
