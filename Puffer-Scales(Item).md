@@ -1,9 +1,11 @@
-The Puffer Scales are item dropped from a [Pufferpup]() at quantities of 1-3. On its own, the item possesses no use, but it is the prime material for several crafting recipes.
+The Puffer Scales are items dropped from a [Pufferpup](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob)) at quantities of 1-3. On its own, the item possesses no use, but it is the prime material for several crafting recipes.
 
 ### Puffer Armor
-* *Puffer Helmet:* Made from 5 pieces of Puffer Scale, possesses
-* *Puffer Chestplate:* Made from 8 pieces of Puffer Scales, possesses
-* *Puffer Legging:* Made from 7 pieces of Puffer Scales, give
-* *Puffer Boots:* Made from 4 pieces of Puffer Scales, 
+* *Puffer Helmet:* Made from 5 pieces of Puffer Scale, gives 1 Armor Point.
+* *Puffer Chestplate:* Made from 8 pieces of Puffer Scales, gives 3 Armor Points.
+* *Puffer Legging:* Made from 7 pieces of Puffer Scales, 2 Armor Point.
+* *Puffer Boots:* Made from 4 pieces of Puffer Scales, 1 Armor Point. 
 
-When worn together, the full set of 
+When worn together, the full set of the armor gives the player a total of 7 Armor Points without Toughness, more or less equal to leather armor in strength. However, the Puffer Armor possesses a built-in Thorns II Enchantment on all of its pieces.
+
+For lacking in its role as stable protection, the Puffer Armor's strong point lies in reflecting damage back at physical attackers. Though as effective early game it is, the armor set's durability and acquisition makes it fall short.
