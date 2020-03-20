@@ -1,4 +1,4 @@
-Being the name of the mod, the Beasts, or mobs, added are the most important and dedicated features of the mod. From the smallest creature to the largest Boss Monster, each serves a purpose to bring massive changes and life to the Minecraft world.
+Being the name of the mod, the Beasts - or more commonly known as mobs - added are the most important and dedicated features of the mod. From the smallest creature to the largest Boss Monster, each serves a purpose to bring massive changes and life to the Minecraft world.
 
 Below is a roster of every known mob that can possibly appear in-game:
 - [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob))
