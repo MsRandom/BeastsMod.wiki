@@ -1,4 +1,4 @@
-While not the sole focus of the Beasts, the biomes are one of the mod's most important features. Being the focal points for both exploration and gameplay, they are constantly expanded upon.
+While not the sole focus of the Beasts, the biomes are one of the mod's most important features. Being the focal points for both exploration, gameplay, and even other features, they are constantly expanded upon.
 
 As of now, the available Biomes of the mod are:
 
