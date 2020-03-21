@@ -19,9 +19,9 @@ All usable equipment thus include:
   * Shell Shield
   * Spartapod armor
 * **Weapons:**
-  * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Uses)
+  * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Usage)
 * **Tools:**
-  * [Jellywood Toolset](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Uses)
+  * [Jellywood Toolset](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Usage)
 ## Misalenous 
 Items that sometimes function like tools, but overall are very varied in specific uses.
 
