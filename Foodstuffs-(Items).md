@@ -27,7 +27,7 @@ The most notable use of the Coconut Juice is for the taming of the [Landwhale](h
 ## Crab Leg
 Dropped with the death of a [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob)), the Crab Leg can either be eaten raw or cooked like a standard food item.
 
-Like a standard food item, a cooked Crab leg restores more Hunger and Saturation as opposed to the uncooked.
+Also like a standard food item, a cooked Crab leg restores more Hunger and Saturation as opposed to the uncooked.
 
 ## Fairy Bread
 The Fairy Bread is a foodstuff crafted from the wings of the [Butterflyfish](https://github.com/MsRandom/BeastsMod/wiki/Butterflyfish-(Mob)) and a Bread.
