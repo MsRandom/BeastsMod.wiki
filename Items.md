@@ -22,7 +22,7 @@ All usable equipment thus include:
   * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Usage)
 * **Tools:**
   * [Jellywood Toolset](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Usage)
-## Misalenous 
+## Miscellaneous 
 Items that sometimes function like tools, but overall are very varied in specific uses.
 
 The list includes:
