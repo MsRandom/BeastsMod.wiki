@@ -16,7 +16,7 @@ All usable equipment thus include:
 * **Armors:**
   * [Puffer Armor](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Puffer-Armor)
   * Turtle Helm
-  * Shellshield
+  * Shell Shield
   * Spartapod armor
 * **Weapons:**
   * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jellywood-(Resource)#Uses)
@@ -27,5 +27,7 @@ Items that sometimes function like tools, but overall are very varied in specifi
 
 The list includes:
 * [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade-(Item))
+* Coconut Bowl
 * Diamond Carrot
-* 
+* Beasts Painting
+* Icon
