@@ -18,5 +18,5 @@ Coral saplings can be crafted by putting together any Coral Essences and Coral b
 
 ##### Crafting
 
-##### Miscellaneous
+###### Miscellaneous
 With many times the length of a vanilla tree on average, it is almost guaranteed that breaking a Coral plant will spawn a [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob)#Coral-Branchie). If planned correctly, a Coral plant farm can double as a minor mob farm.
