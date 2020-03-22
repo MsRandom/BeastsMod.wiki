@@ -5,12 +5,12 @@ Like some other unique generations in the biome, the Corals technically fall und
 ### **Materials:**
 
 ##### Coral
-As opposed to the vanilla Coral, Land Corals do not die in contact with either water or air, and are distinguished based on their color. The variants being Yellow, Red, Blue, Pink, and Purple. They share the same block properties with Update Aquatic's corals otherwise.
+As opposed to the vanilla Coral, Land Corals die in contact with neither water nor air, and are distinguished based on their color. The variants being Yellow, Red, Blue, Pink, and Purple. They share the same block properties with Update Aquatic's corals otherwise.
 
 ##### Coral Plant 
 Like the land Coral block, the Plant can generate as five different variants. They grow in a fashion similar to Chorus plants and can be harvested in much the same way. Each plant block broken can drop 0-1 Coral Block of the corresponding color.
 
-####### Coral Essence
+###### Coral Essence
 An additional drop from the breaking of a Coral Plant segment at 0-1 per block. Their color depends on the type of the broken Coral Plant.
 
 ### **Usage:**
