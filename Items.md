@@ -21,10 +21,10 @@ The materials available in-game are:
   * [Anemone Mouth](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Resource)#Anemone-Mouth)
   * [Coral](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral)
   * [Coral Plant](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral-Plant)
+  * [Hermit Shell](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell-(Item))
 * **Crafting items**
   * [Coral Essence](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral-Essence)
   * [Puffer Scales](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item))
-  * Hermit Shell
   * Spartapod Chitin
   * Athapod Chitin
 ## Equipment
@@ -33,7 +33,7 @@ Items that can be physically put onto the player, or tools and weapons that serv
 All usable equipment thus include:
 * **Armors:**
   * [Puffer Armor](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item)#Puffer-Armor)
-  * Turtle Helm
+  * [Turtle Helm](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell-(Item)#Turtle-Helm)
   * Shell Shield
   * Spartapod armor
 * **Weapons:**
