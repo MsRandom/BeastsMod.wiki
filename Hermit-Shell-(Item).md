@@ -8,4 +8,4 @@ Although it can provide defense around the level of an Iron Helmet, the Turtle H
 
 Despite its slight inferiority in quality to diamond, the Turtle helm can be a powerful long term investment, especially if properly enchanted.
 
-However, no matter unlikely, the Turtle helm may potentially be permanently attached to the player should it gain the Curse of Binding, precaution is advised for Hardcore worlds.
+However, no matter unlikely, the Turtle helm may potentially be indefinitely attached to the player should it gain the Curse of Binding, precaution is advised for Hardcore worlds.
