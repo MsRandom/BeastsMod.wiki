@@ -11,18 +11,19 @@ Items that are either blocks or items that can be used for the process of crafti
 The materials available in-game are:
 * **Blocks**
   * Shell
-  * Palm blocks
-  * Palm Leaves
-  * Jellywood
-  * Jellywood Leaves
-  * Anemone Stalk
-  * Anemone Tentacle
-  * Anemone Mouth
-  * Coral
-  * Coral Plant
+  * [Palm Log](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm-(Resource)#Palm-Log)
+  * [Palm Leaves](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm-(Resource)#Palm-Leaves)
+  * [Jellywood Log](https://github.com/MsRandom/BeastsMod/wiki/Jellywood-(Resource)#Jellywood-Log)
+  * [Jellywood Leaves](https://github.com/MsRandom/BeastsMod/wiki/Jellywood-(Resource)#Jellywood-Leaves)
+  * [Jellywood Tentacle](https://github.com/MsRandom/BeastsMod/wiki/Jellywood-(Resource)#Jellywood-Tentacle)
+  * [Anemone Stalk](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Resource)#Anemone-Stalk)
+  * [Anemone Tentacle](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Resource)#Anemone-Tentacle)
+  * [Anemone Mouth](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Resource)#Anemone-Mouth)
+  * [Coral](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral)
+  * [Coral Plant](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral-Plant)
 * **Crafting items**
-  * Coral Essence
-  * Puffer Scales
+  * [Coral Essence](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral-Essence)
+  * [Puffer Scales](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item))
   * Hermit Shell
   * Spartapod Chitin
   * Athapod Chitin
