@@ -14,4 +14,4 @@ Along with their practical use, the Pufferpup comes with some cosmetic features 
 
 In context, Bufford is a direct reference to the Pufferpup's - and consequently the mod's - humble beginnings.
 
-Also they drop 1-3 [Puffer Scales](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales(Item)#Puffer-Armor), a crafting material.
+Also they drop 1-3 [Puffer Scales](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item)#Puffer-Armor), a crafting material.
