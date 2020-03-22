@@ -4,14 +4,19 @@ Like some other unique generations in the biome, the Corals technically fall und
 
 ### **Materials:**
 
-*Coral:* As opposed to the vanilla Coral, Land Corals do not die in contact with either water or air, and are distinguished based on their color. The variants being Yellow, Red, Blue, Pink, and Purple. They share the same block properties with Update Aquatic's corals otherwise.
+##### Coral
+As opposed to the vanilla Coral, Land Corals do not die in contact with either water or air, and are distinguished based on their color. The variants being Yellow, Red, Blue, Pink, and Purple. They share the same block properties with Update Aquatic's corals otherwise.
 
-*Coral Plant:* Like the land Coral block, the Plant can generate as five different variants. They grow in a fashion similar to Chorus plants and can be harvested in much the same way. Each plant block broken can drop 0-1 Coral block or Coral Essence of the corresponding color.
+##### Coral Plant 
+Like the land Coral block, the Plant can generate as five different variants. They grow in a fashion similar to Chorus plants and can be harvested in much the same way. Each plant block broken can drop 0-1 Coral block or Coral Essence of the corresponding color.
 
 ### **Usage:**
 
-*Growing:* Coral saplings can be crafted by putting together some Coral Essence and Coral blocks in the crafting grid. The sapling can then be planted on a block of Sand and grow naturally much like a tree, even able to be accelerated with Bone Meal.
+##### Growing
+Coral saplings can be crafted by putting together any Coral Essences and Coral blocks of the same color in the crafting grid. The sapling can then be planted on a block of Sand and grow naturally much like a tree, even able to be accelerated with Bone Meal.
+![Red coral sapling](https://i.imgur.com/MYg0EbZ_d.jpg?maxwidth=640&shape=thumb&fidelity=medium)
 
-*Crafting:*
+##### Crafting
 
-*Miscellaneous:* With many times the length of a vanilla tree on average, it is almost guaranteed that breaking a Coral plant will spawn a [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob)#Coral-Branchie). If planned correctly, a Coral plant farm can double as a minor mob farm.
+##### Miscellaneous
+With many times the length of a vanilla tree on average, it is almost guaranteed that breaking a Coral plant will spawn a [Coral Branchie](https://github.com/MsRandom/BeastsMod/wiki/Branchie-(Mob)#Coral-Branchie). If planned correctly, a Coral plant farm can double as a minor mob farm.
