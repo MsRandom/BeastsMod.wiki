@@ -19,5 +19,5 @@ By breaking a Jellywood Leaves block, the player may obtain a Jellywood Sapling 
 ##### Crafting
 The Jellywood Logs can be processed into the purplish Jellywood Planks, with all standard functions of any vanilla plank types. Furthermore, they can be used to create a whole new class of tools with the basic statistics of wooden tools but can inflict the poison effect on mobs hit by them.
 
-######Miscellaneous
+###### Miscellaneous
 With their inflicted poison effect Jellywood Tentacles can be an effective tool to weaken mobs without actually killing them. Ideal for non-undead mob farms, though they are difficult to obtain. 
