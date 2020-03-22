@@ -1,10 +1,6 @@
 Bar the means of direct interference, items are the arguably most important means a mod can interact with the player. To that end, Beasts aims to provide an array of crafting recipes, equipment, and useful goodies in amounts no less equal to every other aspect of the mod.
 
-There many items brought to by the mod, easily more numerous than even the creatures in it. Each with varying uses, and divided by such. Note that these do not include blocks in item form.
-## Material
-Materials are items that usually have no much use of their own, but usually can be crafted into other forms.
-
-Materials are listed with the Item, and thus has no specified page.
+There many items brought to by the mod, easily more numerous than even the creatures in it. Each with varying uses, and divided by such. Note that these do not include blocks in item form or crafting materials.
 ## Foodstuffs
 Items that can physically be consumed by the player to add to their hunger bar. 
 
@@ -19,9 +15,9 @@ All usable equipment thus include:
   * Shell Shield
   * Spartapod armor
 * **Weapons:**
-  * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Usage)
+  * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Crafting)
 * **Tools:**
-  * [Jellywood Toolset](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Usage)
+  * [Jellywood Toolset](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Crafting)
 ## Miscellaneous 
 Items that sometimes function like tools, but overall are very varied in specific uses.
 
