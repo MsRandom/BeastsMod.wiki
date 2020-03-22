@@ -14,7 +14,7 @@ Items that can be physically put onto the player, or tools and weapons that serv
 
 All usable equipment thus include:
 * **Armors:**
-  * [Puffer Armor](https://github.com/MsRandom/BeastsMod/wiki/Puffer Scales-(Items)#Puffer-Armor)
+  * [Puffer Armor](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Items)#Puffer-Armor)
   * Turtle Helm
   * Shell Shield
   * Spartapod armor
