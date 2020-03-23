@@ -16,7 +16,7 @@ An additional crafting material dropped from the breaking of a Coral Plant segme
 ### **Usage:**
 
 ##### Growing
-Once crafted he sapling of a coral plant can then planted on a block of Sand and grow naturally much like a tree, even able to be accelerated with Bone Meal.
+Once crafted, the sapling of a coral plant can then planted on a block of Sand and grow naturally much like a tree, even able to be accelerated with Bone Meal.
 
 #### Coral Essence (Item)
 The coral essence is more than is it seems to be, as it plays the role of a fairy useful [Crafting material](https://github.com/MsRandom/BeastsMod/wiki/Coral-Essence-(Item)).
