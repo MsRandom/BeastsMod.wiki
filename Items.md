@@ -25,6 +25,7 @@ The materials available in-game are:
 * **Crafting items**
   * [Coral Essence](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral-Essence)
   * [Puffer Scales](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item))
+  * [Coconut (Item)](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item))
   * Spartapod Chitin
   * Athapod Chitin
 ## Equipment
