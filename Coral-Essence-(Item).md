@@ -9,6 +9,6 @@ A Coral Sapling of any color is made with five Coral Essence and four Coral Bloc
 | :---------- | :---------- | :--------- | :---------- | :---------- |
 | Red | Blue | Yellow | Pink | Purple |
 
-The [Usage](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Growing) of the Coral Sapling is fairy standard.
+The [Usage](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Growing) of the Coral Sapling is fairly standard.
 
 ### Corallium
