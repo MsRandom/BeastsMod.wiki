@@ -14,7 +14,7 @@ When worn together, the full set of the armor gives the player a total of 7 Armo
 
 For lacking in its role as stable protection, the Puffer Armor's strong point lies in reflecting damage back at physical attackers. Though as effective early game it is, the armor set's durability and acquisition make it fall short in the long term.
 
-### Beats Painting
+### Beasts Painting
 
 The Beasts Painting is a decorative item created by putting a Puffer Scale and Painting in the crafting Grid.
 ![Art Attack](https://i.imgur.com/ALnXtbt_d.jpg?maxwidth=640&shape=thumb&fidelity=High)
