@@ -14,7 +14,7 @@ Similar to end rods, they are a non-full block that hangs on the rim of the Jell
 ### **Usage:**
 
 ##### Growing
-By breaking a Jellywood Leaves block, the player may obtain a Jellywood Sapling that resembles a jellyfish polyp. Planting them is much like a normal sapling, and they can be accelerated with the use of Bone Meal.
+By breaking a Jellywood Leaves block, the player may obtain a Jellywood Sapling that resembles a jellyfish polyp. Planting them is much like a normal sapling - but only on a Sand block - and they can be accelerated with the use of Bone Meal.
 
 ##### Crafting
 The Jellywood Logs can be processed into the purplish Jellywood Planks, with all standard functions of any vanilla plank types. Furthermore, they can be used to create a whole new class of tools with the basic statistics of wooden tools but can inflict the poison effect on mobs hit by them.
