@@ -16,13 +16,13 @@ The coconut is a foodstuff obtained through either a [Coconut Palm tree](https:/
 
 The coconut restores a decent 1.5 Points of Hunger and Saturation, but cannot be stacked. Lowering its overall value as a food source.
 
-Aside from its nutritional uses, the player can also throw the Coconut by pressing Shift+Rightclick, alluding to its use as the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade-(Item)).
+Aside from its nutritional uses, the player can also throw the Coconut by pressing Shift+Rightclick, alluding to its use as the [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item)#Coco-nade).
 ### Coconut Juice
 Coconut Juice is a further processed form of the Coconut, two of the item can be obtained by putting one Coconut in the crafting grid with any type of sword. 
 
 Like the Coconut, they can be consumed to restore Hunger and Saturation, but they can at least be stacked to two at a time.
 
-The most notable use of the Coconut Juice is for the taming of the [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) and the production of [Coconut bowls](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Bowl-(Item)).
+The most notable use of the Coconut Juice is for the taming of the [Landwhale](https://github.com/MsRandom/BeastsMod/wiki/Landwhale-(Mob)) and the production of [Coconut bowls](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item)#Coconut-Bowl).
 
 ## Crab Leg
 Dropped with the death of a [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob)), the Crab Leg can either be eaten raw or cooked like a standard food item.
@@ -39,6 +39,8 @@ Not a food item consumable by humans, the Leafy bone is an item with the purpose
 
 ## Meat Scraps
 Not meant for the player, the Meat Scraps are a byproduct of feeding and breeding the [Anemone Crawler](https://github.com/MsRandom/BeastsMod/wiki/Anemone-Crawler-(Mob)) that can only be consumed by the [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Structure)).
+
+## Reef Mixture
 
 ## Skewer Shrimp Meat
 Obtained from killing [the mob](https://github.com/MsRandom/BeastsMod/wiki/Skewer-Shrimp-(Mob)), Skewer Shrimp meat comes in both their raw and cooked versions. 
