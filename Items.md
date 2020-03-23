@@ -48,5 +48,5 @@ The list includes:
 * [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item)#Coco-nade)
 * [Coconut Bowl](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item)#Coconut-Bowl)
 * Diamond Carrot
-* [Beasts Painting](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Items)#Beats-Painting)
+* [Beasts Painting](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item)#Beats-Painting)
 * Icon
