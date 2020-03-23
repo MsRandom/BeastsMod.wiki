@@ -7,6 +7,7 @@ Like any decent mod, Beasts offer the player an opportunity to explore the furth
 * [Fairy Bread](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Fairy-Bread)
 * [Leafy Bone](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Leafy-Bone)
 * [Meat Scraps](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Meat-Scraps)
+* [Reef Mixture](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Reef-Mixture)
 * [Skewer Shrimp Meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Skewer-Shrimp-Meat)
   * [Shrimp Kebab](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Shrimp-Kebab)
 * [Vile Eel Chop](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Vile-Eel-Chop)
