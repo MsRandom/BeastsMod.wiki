@@ -23,7 +23,7 @@ The materials available in-game are:
   * [Coral Plant](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral-Plant)
   * [Hermit Shell](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell-(Item))
 * **Crafting items**
-  * [Coral Essence](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource)#Coral-Essence)
+  * [Coral Essence](https://github.com/MsRandom/BeastsMod/wiki/Coral-Essence-(Item))
   * [Puffer Scales](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item))
   * [Coconut (Item)](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item))
   * Spartapod Chitin
