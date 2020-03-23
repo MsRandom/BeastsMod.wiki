@@ -10,7 +10,7 @@ Items that are either blocks or items that can be used for the process of crafti
 
 The materials available in-game are:
 * **Blocks**
-  * Shell
+  * [Shell](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Item))
   * [Palm Log](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm-(Resource)#Palm-Log)
   * [Palm Leaves](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Palm-(Resource)#Palm-Leaves)
   * [Jellywood Log](https://github.com/MsRandom/BeastsMod/wiki/Jellywood-(Resource)#Jellywood-Log)
@@ -35,7 +35,7 @@ All usable equipment thus include:
 * **Armors:**
   * [Puffer Armor](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item)#Puffer-Armor)
   * [Turtle Helm](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell-(Item)#Turtle-Helm)
-  * Shell Shield
+  * [Shell Shield](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Item))
   * Spartapod armor
 * **Weapons:**
   * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Crafting)
