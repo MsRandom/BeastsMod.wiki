@@ -10,6 +10,6 @@ Despite their small size, the coconut crabs have 10 HP/5 Hearts of health, and c
 
 Leaning on the more terrestrial side of the crab family, the Coconut Crab is capable of drowning.
 
-The [coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut) they carry can only be harvested as a mob drop, this kills the crab. An additional of 1-3 [Crab legs](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Crab-Legs) can be dropped also, which are moderately good food items.
+The [coconut](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut) they carry can only be harvested as a mob drop, this kills the crab. An additional of 1-3 [Crab legs](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Crab-Leg) can be dropped also, which are moderately good food items.
 
 For its special ability, the crab uses a sword. Similar to a Zombie, the Coconut crab can pick up any dropped items identified as swords on the ground and wield them with corresponding damage, and only upon death that they drop their weapon. Whether they can spawn naturally armed remains inconclusive. 
