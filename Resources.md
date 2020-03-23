@@ -9,3 +9,6 @@ The current resources available to the player are:
 - [Land Coral](https://github.com/MsRandom/BeastsMod/wiki/Coral-(Resource))
 ### Minerals
 ### Vegetation
+- Glowroots
+### Miscellaneous 
+- [Small Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Item))
