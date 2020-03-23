@@ -10,6 +10,11 @@ As the name implies, the item works much like a handheld grenade. When thrown, i
 
 With its destructive power especially en-masse, the Coco-nade can be regarded as one of the most powerful weapons in the mod, though it is also the most hazardous to use.
 
+#### Coconut Juice
+Combining a Coconut and any viable sword in the crafting grid will create two Coconut Juice - which is also the maximum stack number of the item - at a time. 
+
+Its main use is as a [Foodstuff](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice)
+
 ### Coconut Bowl 
 The coconut bowl is created upon the consumption of the [Coconut Juice](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Coconut-Juice).
 
