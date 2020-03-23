@@ -2,7 +2,7 @@ Shell, while an item is more concentrated in the gargantuan [Land Shells](https:
 
 All variants of Shells can be harvested from these blocks with any Pickaxes, though they are weak themselves.
 
-While their use as a [decorative blocks](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Structure)#Crafting) is known, they are also the crafting ingredient to some items.
+While their use as a decorative blocks is known, they are also the crafting ingredient to some items.
 
 ### Shell Shield
 The Shell Shield is a defensive armament crafted with 7 White Shell.
