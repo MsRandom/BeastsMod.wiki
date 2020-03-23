@@ -1,4 +1,4 @@
-* Coconut palm trees are one of the new types of trees added in Beasts, they can naturally generate in the [Dried Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)).
+Coconut palm trees are one of the new types of trees added in Beasts, they can naturally generate in the [Dried Reef](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)).
 
 ### **Materials:**
 
@@ -9,7 +9,7 @@ The log from the trunk of a Coconut palm tree, they are functionally similar to 
 The leaf type of the Coconut palm, the block behaves like standard leaves and can be harvested with Shears.
 
 ##### Coconut
-Periodically, Palm leaves not placed by the player generates coconuts that will fall down and embed themselves into the ground. Mobs under a falling coconut will suffer 3 HP/1.5 Hearts of damage. Harvesting the coconut only requires the player to Right-click the entity. Though sometimes, this may lead the player to encounter a [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob)).
+Periodically, Palm leaves not placed by the player generate coconuts that will fall down and embed themselves into the ground. Mobs under a falling coconut will suffer 3 HP/1.5 Hearts of damage. Harvesting the coconut only requires the player to Right-click the entity. Though sometimes, this may lead the player to encounter a [Coconut Crab](https://github.com/MsRandom/BeastsMod/wiki/Coconut-Crab-(Mob)).
 
 ### **Usage:**
 
