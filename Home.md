@@ -4,8 +4,8 @@ Welcome to the Beasts Mod wiki! All of the info for Beasts will be added here. I
 # Navigation
 To learn more about the mod, you can visit these main categories of interest:
 
-* [Items](https://github.com/MsRandom/BeastsMod/wiki/Items)
 * [Biomes](https://github.com/MsRandom/BeastsMod/wiki/Biomes)
   * [Mobs](https://github.com/MsRandom/BeastsMod/wiki/Mobs)
   * [Structure](https://github.com/MsRandom/BeastsMod/wiki/Structures)
   * [Resources](https://github.com/MsRandom/BeastsMod/wiki/Resources)
+  * [Items](https://github.com/MsRandom/BeastsMod/wiki/Items)
