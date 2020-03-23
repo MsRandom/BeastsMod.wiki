@@ -6,7 +6,7 @@ Items that can physically be consumed by the player to add to their hunger bar, 
 
 Due to this nature, they share [a common page](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)).
 ## Material
-Items that are either blocks or items that can be used for the process of crafting. Material is a blanket for items that possess no direct function in their default form.
+Items that are either blocks or items that can be used for the process of crafting. Material is a blanket for items that possess no direct function in their default form, as such, some materials will have dedicated pages.
 
 The materials available in-game are:
 * **Blocks**
@@ -35,7 +35,7 @@ All usable equipment thus include:
 * **Armors:**
   * [Puffer Armor](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Item)#Puffer-Armor)
   * [Turtle Helm](https://github.com/MsRandom/BeastsMod/wiki/Hermit-Shell-(Item)#Turtle-Helm)
-  * [Shell Shield](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Item))
+  * [Shell Shield](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Item)#Shell-Shield)
   * Spartapod armor
 * **Weapons:**
   * [Jellywood Sword](https://github.com/MsRandom/BeastsMod/wiki/Jelly-wood-(Resource)#Crafting)
