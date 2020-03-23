@@ -2,7 +2,7 @@ Bar the means of direct interference, items are the arguably most important mean
 
 There many items brought to by the mod, easily more numerous than even the creatures in it. Each with varying uses, and divided by such. 
 ## Foodstuffs
-Items that can physically be consumed by the player to add to their hunger bar. 
+Items that can physically be consumed by the player to add to their hunger bar, though this is not always strictly the case.
 
 Due to this nature, they share [a common page](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)).
 ## Material
@@ -44,8 +44,8 @@ All usable equipment thus include:
 Items that sometimes function like tools, but overall are very varied in specific uses.
 
 The list includes:
-* [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coco-nade-(Item))
-* Coconut Bowl
+* [Coco-nade](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item)#Coco-nade)
+* [Coconut Bowl](https://github.com/MsRandom/BeastsMod/wiki/Coconut-(Item)#Coconut-Bowl)
 * Diamond Carrot
-* Beasts Painting
+* [Beasts Painting](https://github.com/MsRandom/BeastsMod/wiki/Puffer-Scales-(Items)#Beats-Painting)
 * Icon
