@@ -13,3 +13,10 @@ The Puffer Scales are items dropped from a [Pufferpup](https://github.com/MsRand
 When worn together, the full set of the armor gives the player a total of 7 Armor Points without Toughness, more or less equal to leather armor in strength. However, the Puffer Armor possesses a built-in Thorns II Enchantment on all of its pieces.
 
 For lacking in its role as stable protection, the Puffer Armor's strong point lies in reflecting damage back at physical attackers. Though as effective early game it is, the armor set's durability and acquisition make it fall short in the long term.
+
+### Beats Painting
+
+The Beasts Painting is a decorative item created by putting a Puffer Scale and Painting in the crafting Grid.
+![Art Attack](https://i.imgur.com/ALnXtbt_d.jpg?maxwidth=640&shape=thumb&fidelity=High)
+
+Functionally, it is identical in mechanics to the Vanilla Paintings, only that the Beasts Paintings will showcase various art pieces with the mod's features as the theme.
