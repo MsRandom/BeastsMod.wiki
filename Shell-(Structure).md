@@ -15,5 +15,5 @@ Four different types of Shell Blocks compose the four possible variants of the G
 #### Crafting
 Four similar shells of all variants could be crafted into a new building block - the Shell Brick - with corresponding Stairs and Slabs.
 
-###### Shell (Item)
+#### Shell (Item)
 The Shell Blocks also relates to the Shell single block, which alludes to its [further use as a crafting item](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Item)).
