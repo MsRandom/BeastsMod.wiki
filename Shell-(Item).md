@@ -1,4 +1,4 @@
-Shell, while an item is more concentrated in the [Giant Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Structure)) structures, it can be more commonly found scattered across [Dried Reefs](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)) as individual non-full blocks.
+Shell, while an item more concentrated in the [Giant Land Shells](https://github.com/MsRandom/BeastsMod/wiki/Shell-(Structure)) structures, it can be more commonly found scattered across [Dried Reefs](https://github.com/MsRandom/BeastsMod/wiki/Dried-Reef-(Biome)) as individual non-full blocks.
 
 All variants of Shells can be harvested from these blocks with any Pickaxes, though they are weak themselves.
 
