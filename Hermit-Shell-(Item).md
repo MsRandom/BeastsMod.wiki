@@ -2,6 +2,7 @@ The Hermit Shell is an Item that can be dropped by killing a [Hermit Turtle](htt
 
 ### Turtle Helm
 With 5 Hermit Shell, the player can create the Turtle Helm, a piece of armor that can be worn on the player's head. Providing 2 Armor Points.
+
 ![(Un)fashionable headwear](https://i.imgur.com/c3iVrtt_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
 
 Although it can provide defense around the level of an Iron Helmet, the Turtle Helm is special in that it will never lose durability. Effectively, this makes it a permanent armament.
