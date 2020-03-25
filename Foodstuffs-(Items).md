@@ -8,6 +8,7 @@ Like any decent mod, Beasts offer the player an opportunity to explore the furth
 * [Leafy Bone](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Leafy-Bone)
 * [Meat Scraps](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Meat-Scraps)
 * [Reef Mixture](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Reef-Mixture)
+* [Scallop Tounge](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Scallop Tounge)
 * [Skewer Shrimp Meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Skewer-Shrimp-Meat)
   * [Shrimp Kebab](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Shrimp-Kebab)
 * [Vile Eel Chop](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Vile-Eel-Chop)
@@ -37,12 +38,16 @@ Not just restoring Hunger and Saturation, the Fairy Bread can also grant the pla
 
 ## Leafy Bone
 ![Calcium](https://i.imgur.com/ShsNNnS_d.jpg?maxwidth=640&shape=thumb&fidelity=medium)
+
 Not a food item consumable by humans, the Leafy bone is an item with the purpose of domesticating the [Pufferpup](https://github.com/MsRandom/BeastsMod/wiki/Pufferpup-(Mob)). The item can be crafted with a Bone and any type of vanilla Leaves blocks.
 
 ## Meat Scraps
 Not meant for the player, the Meat Scraps are a byproduct of feeding and breeding the [Anemone Crawler](https://github.com/MsRandom/BeastsMod/wiki/Anemone-Crawler-(Mob)) that can only be consumed by the [Giant Anemone](https://github.com/MsRandom/BeastsMod/wiki/Anemone-(Structure)).
 
 ## Reef Mixture
+![Seafood?](https://i.imgur.com/BArlSt1_d.jpg?maxwidth=640&shape=thumb&fidelity=High)
+
+## Scallop Tounge
 
 ## Skewer Shrimp Meat
 Obtained from killing [the mob](https://github.com/MsRandom/BeastsMod/wiki/Skewer-Shrimp-(Mob)), Skewer Shrimp meat comes in both their raw and cooked versions. 
@@ -50,6 +55,7 @@ Obtained from killing [the mob](https://github.com/MsRandom/BeastsMod/wiki/Skewe
 Eaten raw, the meat restores Hunger and Saturation but inflicts the Hunger potion effect for 30 seconds/600 ticks at multiplier 1. cooked Skewer Shrimp meat restores a significant Hunger and Saturation more.
 ### Shrimp Kebab
 ![Irony](https://i.imgur.com/HUO3dsN_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
+
 By using one stick and one raw Skewer Shrimp Meat in the crafting grid, the player can obtain one Raw Shrimp Kebab, which in turn can be cooked.
 
 Despite using the same amount of shrimp, both the raw and cooked Shrimp Kebab restores Hunger and Saturation more than their unprocessed counterpart. This means that with only a stable supply of sticks, the Shrimp Kebab can become a far more viable and effective food source.
