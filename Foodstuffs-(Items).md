@@ -8,7 +8,7 @@ Like any decent mod, Beasts offer the player an opportunity to explore the furth
 * [Leafy Bone](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Leafy-Bone)
 * [Meat Scraps](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Meat-Scraps)
 * [Reef Mixture](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Reef-Mixture)
-* [Scallop Tounge](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Scallop Tounge)
+* [Scallop Tounge](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Scallop-Tounge)
 * [Skewer Shrimp Meat](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Skewer-Shrimp-Meat)
   * [Shrimp Kebab](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Shrimp-Kebab)
 * [Vile Eel Chop](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Vile-Eel-Chop)
