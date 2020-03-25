@@ -14,4 +14,4 @@ Ideally, direct encounters with the Scallop should be avoided, as they pose the 
 
 If combat is inevitable, a viable tactic against the Scallop is to light the surrounding on fire.
 
-Though, once defeated, the Scallop do drop their [Tounge](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Scallop-Tounge), that can recompensate the player on the health they have lost.
+Though, once defeated, the Scallop do drop their [Tounge](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Scallop-Tounge), that may recompensate the player on the health they have lost.
