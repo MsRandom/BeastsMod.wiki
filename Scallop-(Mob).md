@@ -10,6 +10,8 @@ It is also shown that the Scallop does not drown like most mobs of the Dry reef,
 
 However, it should be known that their unimpressive stature doesn't make them outrageously dangerous in combat, for their extreme speed and small hitbox allow them to easily evade and wear down fully equipped players in close quarters. 
 
-Ideally, encounters with the Scallop should be avoided, as they pose a high risk of death without any form of compensation. Fortunately, the short detection range of the Scallop makes avoiding and disengaging them relatively simple.
+Ideally, direct encounters with the Scallop should be avoided, as they pose the player high risk of death. Fortunately, the short detection range of the Scallop makes avoiding and disengaging them relatively simple.
 
 If combat is inevitable, a viable tactic against the Scallop is to light the surrounding on fire.
+
+Though, once defeated, the Scallop do drop their [Tounge](https://github.com/MsRandom/BeastsMod/wiki/Foodstuffs-(Items)#Scallop-Tounge), that can recompensate the player on the health they have lost.
