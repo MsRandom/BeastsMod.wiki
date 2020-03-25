@@ -17,6 +17,7 @@ For lacking in its role as stable protection, the Puffer Armor's strong point li
 ### Beasts Painting
 
 The Beasts Painting is a decorative item created by putting a Puffer Scale and Painting in the crafting Grid.
+
 ![Art Attack](https://i.imgur.com/ALnXtbt_d.jpg?maxwidth=640&shape=thumb&fidelity=High)
 
 Functionally, it is identical in mechanics to the Vanilla Paintings, only that the Beasts Paintings will showcase various art pieces with the mod's features as the theme.
