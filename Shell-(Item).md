@@ -6,6 +6,7 @@ While their use [as a decorative block](https://github.com/MsRandom/BeastsMod/wi
 
 ### Shell Shield
 The Shell Shield is a defensive armament crafted with 7 White Shell.
+
 ![Shellshocking](https://i.imgur.com/JlGfX2v_d.jpg?maxwidth=640&shape=thumb&fidelity=high)
 
 It can be equipped on the player's offhand and be used as a cheaper alternative to the standard shield, with only a slight disadvantage in durability.
